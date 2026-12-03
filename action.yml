@@ -49,7 +49,7 @@ inputs:
 
 runs:
   using: "docker"
-  image: docker://wpengine/site-deploy:2.0.0@sha256:99f8d989d0199a372de1736bfdf9160924ca6c64d0477b1d04bf94d421503ab4
+  image: docker://wpengine/site-deploy:2.0.0@sha256:ae69176848c33df78145c4ad62da6d2b88ac260549058242caa8ff01e8ac5f8f
   env:
     WPE_SSHG_KEY_PRIVATE: ${{ inputs.WPE_SSHG_KEY_PRIVATE }}
     WPE_ENV: ${{ inputs.WPE_ENV }}
